@@ -1,0 +1,101 @@
+:root {
+  --color-primary-dark: #010905;
+  --color-secondary-dark: #1a211e;
+  --color-light: #ffffff;
+  --color-accent: #1c5b80;
+  --font-body: 'Public Sans', sans-serif;
+  --font-heading: 'Lora', serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-primary-dark);
+  color: var(--color-light);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+section {
+  padding-top: 112px;
+  padding-bottom: 112px;
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: var(--color-light);
+  border: 1px solid var(--color-accent);
+}
+
+.btn-secondary {
+  background-color: var(--color-light);
+  color: var(--color-primary-dark);
+  border: 1px solid var(--color-light);
+}
+
+@media (max-width: 768px) {
+  section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Only box it on large desktop screens */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1650px;
+    margin: 0 auto;
+  }
+}
